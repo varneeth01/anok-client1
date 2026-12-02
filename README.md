@@ -1,5 +1,5 @@
 # Sharvani Nursing Institutions
 
-Static, multi-page nursing admissions website. Open index.html or serve the repository with a static host. Contact enquiries open WhatsApp with a prefilled message; the visitor must press Send. Phone calls are also available.
+Static site deployed on Netlify from main. The contact form opens a prefilled WhatsApp message; the visitor must press Send. Confirm the destination number receives WhatsApp.
 
-Before launch: set canonical URLs and add an absolute sitemap after confirming the production domain; verify course eligibility, government orders and details with the institution; verify the phone number can receive WhatsApp; verify the Google Business Profile. Stock imagery is illustrative.
+Canonicals, social URLs and sitemap use the current Netlify domain. Update them if a custom domain is added. Confirm the exact paramedical courses and their approvals with the institution before adding specifics. Confirm current eligibility, approvals, affiliations and admission details. Campus photographs were supplied for this website.
